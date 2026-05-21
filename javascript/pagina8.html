@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objeto Date do Javascript</title>
+
+    <h1>Bem vindo! </h1>
+
+    <script type="text/javascript">
+        let intSemana, srtSemana
+        /*
+            Objeto Date() do javascript contém métodos (funções) relacionadas a data e hora do sistema computacional.
+            O Operador new é um comando do javascript que instancia uma classe, que neste caso, instancia a classe Date. Instanciar é desembrular/ desencapsular uma classe , ou seja, a classe aberta para ser utilizada, se torna um objeto.
+        */
+        let data = new Date()
+        intSemana = data.getDay()
+        /*
+            Este método contém valor numerico inteiro do dia da semana, como por exemplo, domingo que representa o valor 0, segunda-feira valor 1, e assim por diante até Sabado, que representa o valor 6.
+        */
+
+        switch (intSemana) {
+            case 0:
+                strSemana = "Domingo";
+                break;
+            case 1:
+                strSemana = "Segunda-Feira";
+                break;
+            case 2:
+                strSemana = "Terça-Feira";
+                break;
+            case 3:
+                strSemana = "Quarta-Feira";
+                break;
+            case 4:
+                strSemana = "Quinta-Feira";
+                break;
+            case 5:
+                strSemana = "Sexta-Feira";
+                break;
+            case 6:
+                strSemana = "Sábado";
+        }
+
+        document.write(" - Hoje é: " + strSemana);
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

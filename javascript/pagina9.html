@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objeto Date do Javascript</title>
+
+    <link rel="stylesheet" href="estilo_script.css" type="text/css">
+
+    <script type="text/javascript">
+        let intMes, strMes
+        let data = new Date()
+        intMes = data.getMonth()
+        /*
+            Este método obtem valor numerico inteiro do dia do mes, como por exemplo, Janeiro representa valor 0, Fevereiro representa valor 1, e assim por diante até Dezembro, qie representa valor 11
+        */
+
+        switch (intMes) {
+            case 0:
+                strMes = "Janeiro";
+                break;
+            case 1:
+                strMes = "Fevereiro";
+                break;
+            case 2:
+                strMes = "Março";
+                break;
+            case 3:
+                strMes = "Abril";
+                break;
+            case 4:
+                strMes = "Maio";
+                break;
+            case 5:
+                strMes = "Junho";
+                break;
+            case 6:
+                strMes = "Julho";
+            case 7:
+                strMes = "Agosto";
+                break;
+            case 8:
+                strMes = "Setembro";
+                break;
+            case 9:
+                strMes = "Outubro";
+                break;
+            case 10:
+                strMes = "Novembro";
+                break;
+            case 11:
+                strMes = "Dezembro";
+                break;
+        }
+
+        document.write("<section> Estamos no Mês de : " + strMes + "</section>");
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

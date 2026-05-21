@@ -1,0 +1,27 @@
+<!-- Estrutura Semântica -->
+<main>
+  <section id="area-iluminacao">
+    <h2>Controle da Sala</h2>
+    <!-- Usamos <figure> para representar a parte visual/gráfica -->
+    <figure id="sala" style="width: 100px; height: 100px; background: black; margin-bottom: 10px;"></figure>
+    
+    <button id="interruptor" type="button">Ligar Luz</button>
+  </section>
+</main>
+
+<!-- Lógica JavaScript -->
+<script>
+  const sala = document.getElementById('sala');
+  const botao = document.getElementById('interruptor');
+
+  botao.addEventListener('click', () => {
+    // Verificamos a cor atual para alternar o estado
+    const estaLigada = sala.style.background === 'yellow';
+    
+    sala.style.background = estaLigada ? 'black' : 'yellow';
+    botao.innerText = estaLigada ? 'Ligar Luz' : 'Desligar';
+    
+    // Acessibilidade: atualiza o estado para leitores de tela
+    botao.setAttribute('aria-pressed', !estaLigada);
+  });
+</script>
